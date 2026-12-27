@@ -1,0 +1,15 @@
+Package: evil-update-center
+Version: 1.0
+Architecture: amd64
+Depends: python3-gi, gir1.2-gtk-3.0, polkitd, pkexec
+Maintainer: Evil Linux <admin@alfarabi.tech>
+Priority: optional
+Section: admin
+Filename: pool/main/e/evil-update-center/evil-update-center_1.0_amd64.deb
+Size: 116328
+SHA256: ac6a78dce784facd485263b92b2989d721b95d92228c2c9a59a826df86b40203
+SHA1: 177ed2a72685c5aec89bd37d1f82bff19a6d358b
+MD5sum: ca8a77faf6bd613dec5800c485f4c7b1
+Description: Evil Linux Update Center
+ GUI application to check and install system updates for Evil Linux.
+

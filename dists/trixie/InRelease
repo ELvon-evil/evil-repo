@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Evil Linux
+Label: Evil Linux
+Codename: trixie
+Date: Sun, 27 Dec 2026 16:47:43 UTC
+Architectures: amd64
+Components: main
+Description: Evil Linux official repository
+MD5Sum:
+ d559fe4ac51934de35e1f4059b2d05f7 549 main/binary-amd64/Packages
+ 146d305887e9799b172a3699fa76d457 396 main/binary-amd64/Packages.gz
+ 8b1c0a3f54a1feb1eb925e9679543473 117 main/binary-amd64/Release
+SHA1:
+ 924fd69574264e728d8189de97a517176ea1fb2b 549 main/binary-amd64/Packages
+ 599a779dc2ff5554f9786a98f4d191b5f49ed6bc 396 main/binary-amd64/Packages.gz
+ 3cf5bbba684829f59b80634cff8fc1a9378a2f36 117 main/binary-amd64/Release
+SHA256:
+ b894813db1c1964ab0fb106456273f2f734e7dcd58f31b43b03726a35504a1d2 549 main/binary-amd64/Packages
+ 818671055eb3db5d28096b4489afaef3deac54656a95eabf102801c51473b74c 396 main/binary-amd64/Packages.gz
+ f2ccc8f848ace408d79614a311681076b070bc60d98a5b0fc7134f65b06c0f75 117 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEqIoPkp2e4HFV+rDiXtsrks1jBuUFAmsxQS8ACgkQXtsrks1j
+BuV1FA/+LnlTExug7jDLeYQnKfzLxZmV1gVtzI/fZYf8GTra2YwYyvs+dwidhotU
+Nlm0n8kvNgRWuWU+Cy/1xMbN6dkeg5Utc20umAA9Zshsj0h+/QOq0/SETCwY5zNb
+vMFAdoMaEejbb9ik5t1NXOKYbDmOm9NKg+HzFL+USj5ozqeGY0JjVHi6xOxrdEHM
+mvB+L/nm3636jysZeP0pCJH3w/shCyRtOi9fLs0xZToP80RHIf+cveNblokAv7c0
+KSuVnJKBfZkcu74xAWCLuyqIF0YnZdStn96pQYAfkMlwfMxEKPha/cqPirSKLUbH
+TZysGKNwTnnc00qnBATk85w2fiB6p+Z7VahBLTY8Hv9yDNmR0G1iehl/edeAOmbH
+MJw+4xPq/Xa0mjcem2X3ZBh16L3Cbj667YQ4Lan4OOCOTKZlm93+Fyqi2Q3Qtpxi
+Uf1UqDc8dqu8Ss3VyeKh/5VaRyKcYGkPCkHWcxpcEL/YgIZkUgXOyDE3nCzqMbiB
+k9kzfcaMafBKLMu3X9+E0xAYw8XAmB3SrWYtl8MyPTcZJ8lS9dYVlZ6auAYXOAn9
++UrlDIUYB1+DQsrKI7LF+JEofKfMVHDglHaVkgbMhJhucLMAH33NQEaXdomBVBvL
+WlBqFvw/Ic3RYTjYiKpUDevGsd7puiC5Sz/EL0Gzk8fPi6+8BJI=
+=VBU0
+-----END PGP SIGNATURE-----

@@ -1,0 +1,7 @@
+Origin: Evil Linux
+Label: Evil Linux
+Codename: trixie
+Architectures: amd64
+Components: main
+Description: Evil Linux official repository
+SignWith: A88A0F929D9EE07155FAB0E25EDB2B92CD6306E5
