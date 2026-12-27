@@ -1,19 +1,19 @@
 Origin: Evil Linux
 Label: Evil Linux
 Codename: trixie
-Date: Sun, 27 Dec 2026 16:47:43 UTC
+Date: Sun, 27 Dec 2026 18:08:07 UTC
 Architectures: amd64
 Components: main
 Description: Evil Linux official repository
 MD5Sum:
- d559fe4ac51934de35e1f4059b2d05f7 549 main/binary-amd64/Packages
- 146d305887e9799b172a3699fa76d457 396 main/binary-amd64/Packages.gz
+ dc0213e5f806c0c2136fec5cce7667ea 1007 main/binary-amd64/Packages
+ c16cd68577b0ccfb81883baeb913d2e7 563 main/binary-amd64/Packages.gz
  8b1c0a3f54a1feb1eb925e9679543473 117 main/binary-amd64/Release
 SHA1:
- 924fd69574264e728d8189de97a517176ea1fb2b 549 main/binary-amd64/Packages
- 599a779dc2ff5554f9786a98f4d191b5f49ed6bc 396 main/binary-amd64/Packages.gz
+ bfd7ba36d7840c6a90206ef07a0f6b18c418033d 1007 main/binary-amd64/Packages
+ b40613b63b76e6f098312ccb52b11c66361e8867 563 main/binary-amd64/Packages.gz
  3cf5bbba684829f59b80634cff8fc1a9378a2f36 117 main/binary-amd64/Release
 SHA256:
- b894813db1c1964ab0fb106456273f2f734e7dcd58f31b43b03726a35504a1d2 549 main/binary-amd64/Packages
- 818671055eb3db5d28096b4489afaef3deac54656a95eabf102801c51473b74c 396 main/binary-amd64/Packages.gz
+ ac49eb7e77b8e662d9ebebcadc04d9751a75fb7890225a019e6223f0153aa6c9 1007 main/binary-amd64/Packages
+ 657162737dd7b29ab2b2e011f387098932c6e27d2d1b451219f5fbbd27862c7c 563 main/binary-amd64/Packages.gz
  f2ccc8f848ace408d79614a311681076b070bc60d98a5b0fc7134f65b06c0f75 117 main/binary-amd64/Release

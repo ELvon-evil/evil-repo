@@ -13,3 +13,17 @@ MD5sum: ca8a77faf6bd613dec5800c485f4c7b1
 Description: Evil Linux Update Center
  GUI application to check and install system updates for Evil Linux.
 
+Package: syswallpaper
+Version: 1.0
+Architecture: amd64
+Maintainer: Evil Linux <evil@elvon.dev>
+Priority: optional
+Section: graphics
+Filename: pool/main/s/syswallpaper/syswallpaper_1.0_amd64.deb
+Size: 1800308
+SHA256: b8a41ede73a7188abf15409d53dfa2e0f48bedc0196347a346bc096504323c24
+SHA1: 3e144bcf24746a4b42c7807ec361e9307ad45a5f
+MD5sum: a391e9ccd18cbc315d31ef30aa25877f
+Description: Evil Linux system wallpapers
+ Default wallpaper collection for Evil Linux.
+
